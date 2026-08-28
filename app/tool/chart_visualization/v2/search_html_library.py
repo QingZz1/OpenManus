@@ -49,7 +49,7 @@ class SearchHtmlLibrary(BaseTool):
                 "description": "The theme of bootstrap template to use.",
                 "enum": [
                     # Light themes
-                    "Brite"
+                    "Brite",
                     "Cerulean",
                     "Materia",
                     "Cosmo",
