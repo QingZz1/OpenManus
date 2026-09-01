@@ -6,7 +6,6 @@ from app.config import config
 from app.tool.file_operators import (
     FileOperator,
     LocalFileOperator,
-    PathLike,
     SandboxFileOperator,
 )
 from typing import List
