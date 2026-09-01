@@ -27,11 +27,12 @@ class SearchHtmlLibraryResponse(ToolResult):
                 f"{'-'*40}"
             )
 
-        return (
-            f"📊 Report Theme: {self.report_bootstrap_theme}\n\n"
-            f"🛠️ Components Content:\n\n"
-            f"{'\n'.join(components_info)}"
-        )
+        return f"""📊 Report Theme: {self.report_bootstrap_theme}
+
+🛠️ Components Content:
+
+{chr(10).join(components_info)}
+        """
 
 class SearchHtmlLibrary(BaseTool):
     """A tool for searching the html library in users' local file system"""
