@@ -1,5 +1,5 @@
 from app.tool.base import BaseTool, ToolResult
-from typing import ClassVar, Dict
+from typing import ClassVar, Dict, List
 from pydantic import BaseModel, ConfigDict, Field, model_validator
 from pathlib import Path
 from app.config import config
@@ -9,7 +9,6 @@ from app.tool.file_operators import (
     PathLike,
     SandboxFileOperator,
 )
-from typing import List
 
 class SearchHtmlLibraryResponse(ToolResult):
     """Structured response from the SearchHtmlLibrary tool, inheriting ToolResult."""
@@ -49,7 +48,7 @@ class SearchHtmlLibrary(BaseTool):
                 "description": "The theme of bootstrap template to use.",
                 "enum": [
                     # Light themes
-                    "Brite"
+                    "Brite",
                     "Cerulean",
                     "Materia",
                     "Cosmo",
